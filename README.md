@@ -7,7 +7,6 @@ gunakan perintah ini untuk memasang
 
 cd ~
 git clone https://github.com/radensaputra595/DFTRA-Core-v2.5.git
-
 syarat lebih lengkap menjalankan nya 
 
 DFTRA Core – Android (Termux)
